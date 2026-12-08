@@ -69,6 +69,8 @@ footer a{color:#f2c9bd}
 .wide{overflow-x:auto}
 .wide table{min-width:560px}
 </style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="map.css">
 </head>
 <body>
 <header class="hero">
@@ -105,6 +107,8 @@ footer a{color:#f2c9bd}
 <section id="route">
 <h2>Day-by-day route</h2>
 <p class="small">Miles are estimates built from the BDR-X section figures and published road distances. The BDR guide says dirt averages 25–30 mph, so dirt days take longer than the miles suggest. Each day lists fuel stops and the fuel range it needs, from the BDR ride plan.</p>
+<div class="rm" data-src="route.geojson"></div>
+<noscript><p class="small">The interactive route map needs JavaScript. Route: Oklahoma City to Alpine, then the Big Bend loop.</p></noscript>
 <ol class="tl">
 <li><div class="d">Day 1 · Sat Apr 3</div><h3>Oklahoma City to Alpine</h3><p><strong>~575 mi, paved.</strong> I-40/I-44 and I-20 through Abilene, Big Spring and Fort Stockton, about 8.5 hours of driving. Riding the bikes down is a full day; with a truck and trailer it's the same road at a slower pace.</p><div class="stay"><b>Night in Alpine:</b> Americas Best Value Inn Alpine <span class="alt">· alternate: The Maverick Inn</span></div></li>
 
@@ -261,5 +265,7 @@ footer a{color:#f2c9bd}
 <div style="margin-top:8px">Sources: <a href="https://ridebdr.com/bigbend/" rel="noopener">Big Bend BDR-X</a> · <a href="https://craigtouchton.com/bdr-bigbend.html" rel="noopener">BDR-X ride plan</a> · <a href="https://www.nps.gov/bibe/planyourvisit/conditions.htm" rel="noopener">NPS alerts &amp; conditions</a> · <a href="https://www.nps.gov/bibe/planyourvisit/fees.htm" rel="noopener">NPS fees</a> · <a href="https://www.nps.gov/bibe/planyourvisit/river-road.htm" rel="noopener">NPS River Road</a> · <a href="https://www.nps.gov/bibe/planyourvisit/visiting-boquillas.htm" rel="noopener">NPS Boquillas</a> · <a href="https://www.nps.gov/bibe/planyourvisit/motorcycles.htm" rel="noopener">NPS motorcycle safety</a> · <a href="https://www.chisosmountainslodge.com/plan/policies-information/" rel="noopener">Chisos Mountains Lodge policies</a> · <a href="https://motelsbigbend.com/motel-rooms-big-bend/" rel="noopener">Chisos Mining Co. Motel</a> · <a href="https://www.booking.com" rel="noopener">Booking.com</a> · <a href="https://www.vrbo.com" rel="noopener">Vrbo</a> · <a href="https://gasprices.aaa.com/state-gas-price-averages/" rel="noopener">AAA gas prices</a></div>
 </footer>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="map.js"></script>
 </body>
 </html>
